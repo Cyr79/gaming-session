@@ -4,6 +4,8 @@ One-click gaming boost for Windows 10 & 11. Pick a game, press Start. End the se
 
 **Website:** https://gamingsession.cyrille-pillon.com
 
+**Project page:** https://cyrille-pillon.com/ (portfolio of Cyrille Pillon, the maker)
+
 ![Gaming Session v1.0](app.png)
 
 ## Download
